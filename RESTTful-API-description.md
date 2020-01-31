@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *PandaBoard is a bulletin board Web API that offers functionality to build image-based bulletin board type conversation platform where people can converse anonymously in a wide variety of topics in multiple threads under one main board. Messages can be read and posted by anyone without logging in, only a nickname is required for each user. Clients using this service can create applications like 4chan.*
 
 ## Main concepts and relations
 ---
@@ -139,7 +139,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: *The API permits user to upload messages to the board. The board contains one category, “general”. Category may contain multiple discussion threads. Threads have an opening message and a Topic. Users can write and read messages to the threads and post pictures among the messages.  Basically, messages and images are contained inside threads and threads are contained in one category “general”. Each message is linked to users nickname and/or anonymous identification number assigned to each user. *
 
 
 
