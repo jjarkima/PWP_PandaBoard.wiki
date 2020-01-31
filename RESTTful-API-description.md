@@ -223,7 +223,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: Imageboards are an important and long-standing internet tradition, and as such there is plenty of related work. Imageboards range from simple forums where users can send text-based messages to the public sphere to purely image-based forms resembling an image gallery more than a forum. An example of an API similar to our PandaBoard API is the imageboard known as vichan. Vichan is a fork of TinyBoard. The general requirements for running Vichan are PhP, MySQL, mbstring, PHP GD, PHP PDO and Unix-like OS. 
+:pencil2: _Imageboards are an important and long-standing internet tradition, and as such there is plenty of related work. Imageboards range from simple forums where users can send text-based messages to the public sphere to purely image-based forms resembling an image gallery more than a forum. An example of an API similar to our PandaBoard API is the imageboard known as vichan. Vichan is a fork of TinyBoard. The general requirements for running Vichan are PhP, MySQL, mbstring, PHP GD, PHP PDO and Unix-like OS. _
 
 
 
