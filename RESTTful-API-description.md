@@ -139,7 +139,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *The API permits user to upload messages to the board. The board contains one category, “general”. Category may contain multiple discussion threads. Threads have an opening message and a Topic. Users can write and read messages to the threads and post pictures among the messages.  Basically, messages and images are contained inside threads and threads are contained in one category “general”. Each message is linked to users nickname and/or anonymous identification number assigned to each user. *
+:pencil2: *The API permits user to upload messages to the board. The board contains one category, “general”. Category may contain multiple discussion threads. Threads have an opening message and a Topic. Users can write and read messages to the threads and post pictures among the messages.  Basically, messages and images are contained inside threads and threads are contained in one category “general”. Each message is linked to users nickname and/or anonymous identification number assigned to each user. ![](https://github.com/jjarkima/PWP_PandaBoard/blob/master/api_diagram.png)*
 
 
 
