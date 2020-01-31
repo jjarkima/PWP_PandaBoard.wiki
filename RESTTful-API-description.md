@@ -234,8 +234,5 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 |**Task** | **Student**|**Estimated time**|
 |-------------|-------------|-------------|
 |System Design |Akseli Tyvelä|4h|
-|:Git configuration:|:Jani Jarkima:|:5h:| 
-|:System Desing:|:Tatu Laakso:|:4h:| 
-|||| 
-|||| 
-|||| 
+|Git configuration|Jani Jarkima|5h| 
+|System Desing|Tatu Laakso|4h| 
