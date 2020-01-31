@@ -180,7 +180,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: _Client 1: End user side_
+_End users use the API to pass their messages and images to the board._
+_Client 2: Dev side_
+_Devs moderate the board through the API._
 
 
 
