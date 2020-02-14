@@ -108,12 +108,32 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Topic model
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Topic ID|INT||Topic UID|Unique|PKEY|
+|Header|String|Cannot be too long.|Text topic header||| 
+|Message text|String|Cannot be too long.|Topic text||| 
+|Post time|INT||Unix timestamp.||| 
+
+Message model
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Message ID|INT||Message UID|Unique|PKEY|
+|Parent Topic ID|INT||Links each message to certain topic.|Unique|FKEY| 
+|Message text|String|Cannot be too long.|Message text||| 
+|Post time|INT||Unix timestamp.||| 
+
+User model
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|User ID|INT||User UID|Unique|PKEY|
+|Username|String|Cannot be too long or contain restricted symbols.||Unique|| 
+|Password|String|Cannot be too long.||||
+|Posted topics ID|INT||IDs of posted topics|Unique|FKEY| 
+|Posted messages ID|INT||IDs of posted messages|Unique|FKEY| 
+
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
