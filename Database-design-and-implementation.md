@@ -136,6 +136,7 @@ User model
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![](https://github.com/jjarkima/PWP_PandaBoard/blob/master/PwP_relations.png)
 
 ## Database implementation
 ---
