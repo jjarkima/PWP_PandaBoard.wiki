@@ -297,9 +297,12 @@ Each of our resources has its own unique identifier, is exposed by its own URI.
 ### Uniform interface
 The API uses standard predefined HTTP methods, being uniform.
 ### Statelessness
-Statelessness is achieved through not having the database tied to time or other such contexts. As such, the API is not reliant on any previous context, but each input is isolated and as such the API is stateless.
+Statelessness is achieved through not having the database tied to time or other such contexts. As such, the API is not reliant on any previous context, but each request is isolated, complete and as such the API is stateless.
 ### Connectedness
 Resources are logically connected, for example message->thread.
+
+### Semantics
+Improved semantics are supplied by our use of existing HTTP protocols.
 
 
 
