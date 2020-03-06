@@ -117,8 +117,9 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Users     |      /api/users        |               Registered Users       |
+|Threads       |      /api/users/threads        |      Threads made by users                |
+|Messages     |           /api/users/threads/messages   |        Messahes in Threads              |
 
 
 :pencil2: *Draw here your state machine diagram*
