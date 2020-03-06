@@ -164,11 +164,9 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|User|GET api/users/<user_id> Returns user with said id|PUT not supported|PATCH no supported|POST api/users/ Creates new user|DELETE api/users/<user_id> deletes user| 
+|THREAD|GET api/threads/<thread_id> returns thread with said id|PUT not supported|PATCH not supported|POST api/threads/thread creates a new thread|DELETE api/threads/<thread_id> deletes thread|  
+|Message|GET api/messages/<message_id> gets message with said id|PUT not supported|PATCH not supported|POST api/messages/message Creates a new message| DELETE api/messages/<message_id> deletes message|  
 
 
 
