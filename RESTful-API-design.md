@@ -292,13 +292,13 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2:
-## Addressability
+### Addressability
 Each of our resources has its own unique identifier, is exposed by its own URI.
-## Uniform interface
+### Uniform interface
 The API uses standard predefined HTTP methods, being uniform.
-## Statelessness
+### Statelessness
 Statelessness is achieved through not having the database tied to time or other such contexts. As such, the API is not reliant on any previous context, but each input is isolated and as such the API is stateless.
-## Connectedness
+### Connectedness
 Resources are logically connected, for example message->thread.
 
 
