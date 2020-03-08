@@ -118,8 +118,8 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Users     |      /api/users        |               Registered Users       |
-|Threads       |      /api/users/threads        |      Threads made by users                |
-|Messages     |           /api/users/threads/messages   |        Messahes in Threads              |
+|Topic       |      /api/users/Topic        |      Topics made by users                |
+|Messages     |           /api/users/Topic/messages   |        Messahes in Topic             |
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -165,7 +165,7 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |User|GET api/users/<user_id> Returns user with said id|PUT not supported|PATCH no supported|POST api/users/ Creates new user|DELETE api/users/<user_id> deletes user| 
-|THREAD|GET api/threads/<thread_id> returns thread with said id|PUT not supported|PATCH not supported|POST api/threads/thread creates a new thread|DELETE api/threads/<thread_id> deletes thread|  
+|Topic|GET api/topics/<topics_id> returns topic with said id|PUT not supported|PATCH not supported|POST api/topics/topic creates a new topic|DELETE api/topics/<topic_id> deletes topic|  
 |Message|GET api/messages/<message_id> gets message with said id|PUT not supported|PATCH not supported|POST api/messages/message Creates a new message| DELETE api/messages/<message_id> deletes message|  
 
 
