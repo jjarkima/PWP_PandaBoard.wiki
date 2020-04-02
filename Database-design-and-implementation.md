@@ -115,6 +115,7 @@ Topic model
 |Header|String|Cannot be too long.|Text topic header||| 
 |Message text|String|Cannot be too long.|Topic text||| 
 |Post time|INT||Unix timestamp.||| 
+|Posted by id|INT|||User id||Unique|FKEY| 
 
 Message model
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -123,15 +124,14 @@ Message model
 |Parent Topic ID|INT||Links each message to certain topic.|Unique|FKEY| 
 |Message text|String|Cannot be too long.|Message text||| 
 |Post time|INT||Unix timestamp.||| 
+|Posted by id|INT|||User id||Unique|FKEY| 
 
 User model
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |User ID|INT||User UID|Unique|PKEY|
 |Username|String|Cannot be too long or contain restricted symbols.||Unique|| 
-|Password|String|Cannot be too long.||||
-|Posted topics ID|INT||IDs of posted topics|Unique|FKEY| 
-|Posted messages ID|INT||IDs of posted messages|Unique|FKEY| 
+|Password|String|Cannot be too long.|||| 
 
 
 
