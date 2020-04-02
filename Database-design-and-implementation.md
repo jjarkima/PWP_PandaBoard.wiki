@@ -115,7 +115,7 @@ Topic model
 |Header|String|Cannot be too long.|Text topic header||| 
 |Message text|String|Cannot be too long.|Topic text||| 
 |Post time|INT||Unix timestamp.||| 
-|Posted by id|INT||||User id||Unique|FKEY| 
+|Posted by id|INT||User id||Unique|FKEY| 
 
 Message model
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -124,7 +124,7 @@ Message model
 |Parent Topic ID|INT||Links each message to certain topic.|Unique|FKEY| 
 |Message text|String|Cannot be too long.|Message text||| 
 |Post time|INT||Unix timestamp.||| 
-|Posted by id|INT||||User id||Unique|FKEY| 
+|Posted by id|INT||User id||Unique|FKEY| 
 
 User model
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
