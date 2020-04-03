@@ -74,7 +74,11 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|User|X|X||X|X| 
+|Topic|X|X||X|X|  
+|Message|X|X||X| X|  
 
 
 
