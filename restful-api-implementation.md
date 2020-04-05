@@ -210,6 +210,6 @@ In this section you can get a maximum of <strong>12</strong> points:
 |:------: |:----------:|:----------------:|
 |programming|Tatu Laakso|30h| 
 |programming|Akseli Tyvelä|30h| 
-|programing|Jani Jarkima|30h| 
+|programming|Jani Jarkima|30h| 
 
 
