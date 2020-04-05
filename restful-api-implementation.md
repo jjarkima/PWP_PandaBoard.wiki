@@ -76,9 +76,12 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|User|X|X||X|X| 
-|Topic|X|X||X|X|  
-|Message|X|X||X| X|  
+|User|X|X||X|X|
+|User Collection|X|||X||  
+|Topic|X|X|||X|  
+|Topic Collection|X|||X| | 
+|Message|X|X|||X|  
+|Message Collection|X|||X| | 
 
 
 
