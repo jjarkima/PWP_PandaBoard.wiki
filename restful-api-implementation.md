@@ -208,9 +208,8 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|programming|Tatu Laakso|30h| 
+|programming|Akseli Tyvelä|30h| 
+|programing|Jani Jarkima|30h| 
 
 
