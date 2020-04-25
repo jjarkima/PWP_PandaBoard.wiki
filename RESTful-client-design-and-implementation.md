@@ -116,7 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The general use case is a person wishing to intelligently discuss current matters online. The person types in their thread or reply in a thoughtful manner and sends it online for the world to see.
 
 
 
