@@ -156,6 +156,8 @@ You can get a maximum of 1.5 points in this section:
 ---
 
 :pencil2: *Add your diagrams here*
+![](https://github.com/jjarkima/PWP_PandaBoard/blob/master/PandaBoard%20Topics.png)
+![](https://github.com/jjarkima/PWP_PandaBoard/blob/master/Pandaboard%20Messages.png)
 
 ### Screen workflow
 
