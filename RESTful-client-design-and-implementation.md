@@ -116,7 +116,9 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: The general use case is a person wishing to intelligently discuss current matters online. The person types in their thread or reply in a thoughtful manner and sends it online for the world to see.
+:pencil2: The general use case is a person wishing to intelligently discuss current matters online. The person types in their thread or reply in a thoughtful manner and sends it online for the world to see. Below is a diagram of functionality offered.
+
+![](https://github.com/jjarkima/PWP_PandaBoard/blob/master/PandaBoard%20usecase.png)
 
 
 
