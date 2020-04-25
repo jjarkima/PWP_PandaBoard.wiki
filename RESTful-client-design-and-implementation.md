@@ -199,7 +199,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: ![](https://github.com/jjarkima/PWP_PandaBoard/blob/master/PandaBoard%20Flow.png)
 
 ## Client implementation
 
