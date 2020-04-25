@@ -77,6 +77,8 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+:pencil2: Our application is a usable client for our PandaBoard imageboard API. The client offers users an interface for users to get, post and navigate through threads and messages on the board. The main screen shows all the fetched threads, and allows the user to open them to see their replies or post their own. The client functions as the endpoint, API calls are what makes it work.The functionality of granting users the ability to discuss current matters in a social environment online is especially important in these difficult times.
+
 ### Functional requirements
 
 ---
