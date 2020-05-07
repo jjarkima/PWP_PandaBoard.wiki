@@ -194,7 +194,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: 
 The course was overall well structured, following a logical order through the different phases of the project. The Lovelace exercises were helpful and provided a good base to build the project work on and offered good amount of information and instructions. The project itself was also very instructional and covered the main aspects of the course topic and offers validate foundation for future work in a workplace. Overall, the course was fairly interesting and quite challenging at times it also feels relevant for the future outside the university. Albeit it's not a perfect one and there are some improvements to be made. For example, the Lovelace environment may not be the best possible one for the users, at least not in its current state and proved too confusing and tacky at times. The Course information should be centralized in a better way preferably in Moodle rather than scattered around Lovelace. Also, the mandatory exercise group sessions should be reworked, we found no actual benefit in dragging ourselves to the university for a few slides and a name in the attendance list. This could be improved by requiring the students to complete certain tasks in the exercise group, but they could be also be completely voluntary. The Lovelace exercises should have individual deadlines, which forces students to complete them in time for maximum benefit during each project phase. 
 
 ## Resources allocation
