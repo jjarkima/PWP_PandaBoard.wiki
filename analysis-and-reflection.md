@@ -154,7 +154,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The most difficult, in terms of time spent, was the API itself. The programming part itself was nothing out of our scope, but there was simply such a great amount of code that going over it to fix errors took its own time. In terms of programming itself the client was the tough part but this time simply because the error messages given were undecipherable and did not help us much.
+
+The easiest was possibly the backend of the project. Our team already had a sizable amount of experience in database design and implementation, so the db was an easy rollout.
 
 
 
