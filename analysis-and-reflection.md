@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Since this was the first RESTful API we developed, we entered into the project not knowing how the end product would look. This shaped our wants and early designs for the API as we could not shape our vision to fit into good REST practices, instead figuring things out as we went along. Thus, a number of our issues during the project work was, in the end, due to fairly simple things stemming from small shortcomings in our original designs which then had to be patched afterwards with extra work. With a RESTful project now seen through to the end, future designs should have more forethought.
 
 
 
