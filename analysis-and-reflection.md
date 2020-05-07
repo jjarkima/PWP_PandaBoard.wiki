@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: In the end, our API was somewhat left in the crossroads. The basic functionality is there and functions as designed, but to create a true interactive imageboard some additional features such as image support would be helpful in breathing actual life into it. Some type of thread/message rating system could also be an interesting factor to consider in diversifying the board features. We originally planned to include these already in the final deliverable, but decided to cut them due to time constraints. As such, our design already supports the additions and their implementation is not anything unfeasible.
 
 
 
